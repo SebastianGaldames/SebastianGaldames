@@ -15,7 +15,7 @@ Muy bien, una vez más desde el principio. Me llamo **Sebastián Galdames**, soy
 - 🕸️ **De día:** Full Stack Developer en [MiMemo](https://mimemo.app/).
 - 🌃 **De noche:** fundador de [Sirius Technology](https://www.siriustech.cl/), donde construyo mis propios productos.
 - ⚡ **Poderes:** arquitectura multi-tenant, facturación electrónica (DTE), seguridad de datos sensibles e IA integrada en productos reales.
-- 📍 **Base:** Curicó, Chile. Disponible para trabajo remoto.
+- 📍 **Base:** Chile. Disponible para trabajo remoto.
 
 <details>
   <summary>💥 <b>Escena postcréditos</b></summary>
