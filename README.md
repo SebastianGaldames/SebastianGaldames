@@ -10,12 +10,14 @@
 
 <img src="assets/t-origen.svg" width="100%" alt="1. Historia de origen" />
 
-Muy bien, una vez más desde el principio. Me llamo **Sebastián Galdames**, soy Ingeniero Civil en Computación y llevo productos SaaS **de cero a producción**: diseño la arquitectura, escribo el código, lo despliego y lo opero.
+<img src="assets/intro.svg" width="100%" alt="Muy bien, una vez más desde el principio. Me llamo Sebastián Galdames, soy Ingeniero Civil en Computación y llevo productos SaaS de cero a producción: diseño la arquitectura, escribo el código, lo despliego y lo opero." />
 
-- 🕸️ **De día:** Full Stack Developer en [MiMemo](https://mimemo.app/).
-- 🌃 **De noche:** fundador de [Sirius Technology](https://www.siriustech.cl/), donde construyo mis propios productos.
-- ⚡ **Poderes:** arquitectura multi-tenant, facturación electrónica (DTE), seguridad de datos sensibles e IA integrada en productos reales.
-- 📍 **Base:** Chile. Disponible para trabajo remoto.
+<p align="center">
+  <a href="https://mimemo.app/"><img src="assets/dia.svg" width="49%" alt="De día: Full Stack Developer en MiMemo" /></a>
+  <a href="https://www.siriustech.cl/"><img src="assets/noche.svg" width="49%" alt="De noche: fundador de Sirius Technology, donde construyo mis propios productos" /></a>
+  <img src="assets/poderes.svg" width="49%" alt="Poderes: arquitectura multi-tenant, facturación electrónica (DTE), seguridad de datos sensibles e IA integrada en productos reales" />
+  <img src="assets/base.svg" width="49%" alt="Base: Chile. Disponible para trabajo remoto" />
+</p>
 
 <details>
   <summary>💥 <b>Escena postcréditos</b></summary>
@@ -43,7 +45,7 @@ Muy bien, una vez más desde el principio. Me llamo **Sebastián Galdames**, soy
 </p>
 
 <p align="center">
-  También: Fastify, Socket.IO, BullMQ, React Native (Expo), Jetpack Compose, n8n y Claude API.
+  <img src="assets/extra.svg" width="100%" alt="También: Fastify, Socket.IO, BullMQ, React Native (Expo), Jetpack Compose, n8n y Claude API" />
 </p>
 
 <img src="assets/t-commits.svg" width="100%" alt="4. Un multiverso de commits" />
