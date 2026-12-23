@@ -19,14 +19,6 @@
   <img src="assets/base.svg" width="49%" alt="Base: Chile. Disponible para trabajo remoto" />
 </p>
 
-<details>
-  <summary>💥 <b>Escena postcréditos</b></summary>
-  <br>
-  Si un proyecto no rompe al menos una vez en producción… ¿de verdad fue desplegado? 😅
-</details>
-
-<br>
-
 <img src="assets/t-misiones.svg" width="100%" alt="2. Misiones" />
 
 <a href="https://github.com/SebastianGaldames/rumbo"><img src="assets/rumbo.svg" width="100%" alt="Rumbo: cliente de escritorio para Git, ligero y de código abierto, hecho en Rust con GPUI" /></a>
@@ -57,6 +49,8 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SebastianGaldames/SebastianGaldames/output/snake.svg?v=1" width="100%" alt="Mapa de contribuciones" />
 </p>
+
+<img src="assets/postcreditos.svg" width="100%" alt="Escena postcréditos: si un proyecto no rompe al menos una vez en producción… ¿de verdad fue desplegado?" />
 
 <p align="center">
   <img src="assets/pie.svg" width="100%" alt="¡Gracias por pasar por mi universo!" />
